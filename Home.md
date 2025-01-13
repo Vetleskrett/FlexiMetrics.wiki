@@ -47,7 +47,7 @@ Delivery {
 }
 
 DeliveryField {
-  UUID id
+  uuid id
   uuid deliveryId
   uuid assignmentFieldId
   object value
